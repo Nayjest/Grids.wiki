@@ -20,5 +20,6 @@ _Note_: Grid component is not always something that can be rendered.
 
 ## Step 3: Rendering
 * Check cached version
+* Prepare components
 * Reset data provider state
 * Render main template
