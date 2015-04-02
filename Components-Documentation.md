@@ -7,7 +7,7 @@ Implementation of date range picker for Bootstrap based on [dangrossman/bootstra
 ###### Including javascript & styles
 
 This component does not includes javascript & styles required to work with bootstrap-daterangepicker.
-You need to include it manually to your pages/layout, see [documentation](https://github.com/dangrossman/bootstrap-daterangepicker#usage).
+You need to download mentioned resources and include it manually to your pages/layout, see [documentation](https://github.com/dangrossman/bootstrap-daterangepicker#usage).
 
 Example:
 ```php
