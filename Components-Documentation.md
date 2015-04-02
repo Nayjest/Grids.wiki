@@ -40,12 +40,13 @@ $grid_config->setComponents([
 ]) 
 ```
 See complete example:
-```
+```php
 $filters_row = $grid_config->getComponentByNameRecursive(FiltersRow::NAME);
 $filters_row->addComponent(
         (new DateRangePicker)
             ->setName($my_filtered_column_name)
             ->setRenderSection("filters_row_column_{$my_filtered_column_name}")
+            ->setDefaultValue([null, null]) 
 );
 ```
 
