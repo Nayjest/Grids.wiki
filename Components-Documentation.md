@@ -87,3 +87,20 @@ Just place instance of ExcelExport into the place inside grid components tree wh
 The component renders link to the current URL extended by one GET parameter telling to grids engine that excel file must be passed to browser instead of standerd html output.
 
 It imposes one important restriction to grids usage: grid must be created before any output, i. e. if you use ExcelExport component, you can't construct your grid inside view template.
+
+#### `Nayjest\Grids\Components\CsvExport`
+##### Overview
+The component provides control for exporting data to CSV.
+
+#### `Nayjest\Grids\Components\RenderFunc`
+
+##### Overview
+The components prints value returned by specified PHP function.
+
+###### Usage
+
+Pass function that will produce required output to RenderFunc constructor argument.
+
+That function will accept Grid instance as first argument and current RenderFunc component as second argument.
+
+Avoid printing html inside function, just return it.
