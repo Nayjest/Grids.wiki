@@ -95,7 +95,7 @@ The component provides control for exporting data to CSV.
 #### `Nayjest\Grids\Components\RenderFunc`
 
 ##### Overview
-The components prints value returned by specified PHP function.
+The component prints value returned by specified PHP function.
 
 ###### Usage
 
