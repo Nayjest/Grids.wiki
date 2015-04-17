@@ -64,3 +64,26 @@ Optins described here has corresponding getters and setters. For example, use _s
 | filteringFunc  | callable                          | Function that will perform filtering. Accepts filter value as first argument and data provider as second argument |
 | label          | string                            | Text label |
 
+#### `Nayjest\Grids\Components\ExcelExport`
+##### Overview
+The component provides control for exporting data to excel.
+
+##### Installation
+The component requires [maatwebsite/excel](https://github.com/Maatwebsite/Laravel-Excel) package.
+Install it using Composer:
+```bash
+composer require maatwebsite/excel
+```
+If you use Laravel5, take 1.3 branch.
+
+Now ExcelExport ready for usage.
+
+##### Usage
+
+Just place instance of ExcelExport into the place inside grid components tree where you want to render "export" button.
+
+##### How it works
+
+The component renders link to the current URL extended by one GET parameter telling to grids engine that excel file must be passed to browser instead of standerd html output.
+
+It imposes one important restriction to grids usage: grid must be created before any output, i. e. if you use ExcelExport component, you can't construct your grid inside view template.
