@@ -69,11 +69,21 @@ The component provides control for exporting data to excel.
 
 ##### Installation
 The component requires [maatwebsite/excel](https://github.com/Maatwebsite/Laravel-Excel) package.
+
+If you use Laravel 4, take 1.3 branch.
+
 Install it using Composer:
 ```bash
 composer require maatwebsite/excel
 ```
-If you use Laravel5, take 1.3 branch.
+
+After updating composer, add the ServiceProvider to the providers array in config/app.php
+
+'Maatwebsite\Excel\ExcelServiceProvider',
+
+Add this to your aliases:
+
+'Excel' => 'Maatwebsite\Excel\Facades\Excel'
 
 Now ExcelExport ready for usage.
 
